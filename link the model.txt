@@ -1,1 +1,0 @@
-https://huggingface.co/mohadfarag1/opt-6.7b-lora
